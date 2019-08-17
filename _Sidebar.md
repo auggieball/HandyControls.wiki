@@ -1,5 +1,5 @@
-* [Home](Home)
-  + [Quick Start](Quick-Start)
+* [خانه](Home)
+  + [شروع سریع](Quick-Start)
 * [Documentation](Documentation)
   + [Tools](Tools)
     + [Converters](ControlCommands)
