@@ -1,4 +1,4 @@
-* [خانه](Home)
+* [خانه](خانه)
   + [شروع سریع](Quick-Start)
 * [Documentation](Documentation)
   + [Tools](Tools)
